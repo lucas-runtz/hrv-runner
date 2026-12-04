@@ -37,8 +37,8 @@ The MAX30101/MAX32664 sensor takes a reading and the firmware turns it into a he
 
 **Dashboard (Flask + Chart.js):** A local web app reads the CSV and renders summaries of metrics (latest HRV, personal baseline, training load, days logged) and interactive charts for HRV, training load, and feel score over time.
 
-![Dashboard screenshot](docs/updated_flask_app_1.png)
-![Dashboard screenshot 2](docs/updated_flask_app_2.png)
+![Dashboard screenshot](docs/final_app.png)
+
 
 **Recovery assessment (Claude API):** The dashboard computes a personal baseline from days the runner reports feeling well-recovered, and sends that along with the day's reading, recent training context and an outlier/anomaly check to the Claude API. The response is a short, specific recovery read reasoned from the runner's own trend, not a fixed population threshold for HRV.
 
